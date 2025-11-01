@@ -1,0 +1,15 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+  // "python.formatting.provider": "black",
+  // "python.linting.ruffEnabled": true,
+  "files.exclude": {
+    "**/Debug": true,
+    "**/Release": true,
+    "**/node_modules": true,
+    "**/.venv": true,
+    "**/venv": true,
+    "**/dist": true,
+    "**/build": true
+  }
+}
+
